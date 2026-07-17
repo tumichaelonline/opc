@@ -46,7 +46,7 @@ Sau đó gõ `claude`, đăng nhập bằng tài khoản Claude của bạn tron
 Dán dòng này vào Terminal:
 
 ```bash
-curl -sL https://raw.githubusercontent.com/TODO-GITHUB-USERNAME/opc/main/install.sh | bash
+curl -sL https://raw.githubusercontent.com/tumichaelonline/opc/main/install.sh | bash
 ```
 
 Mất khoảng 5 giây. Toàn bộ 4 bài học và quà tặng nằm trong máy bạn.

@@ -8,6 +8,6 @@
 
 ### Việc phải làm TRƯỚC khi phát hành (không đẩy repo khi chưa xong)
 
-- [ ] Tạo repo GitHub public, thay `TODO-GITHUB-USERNAME` trong install.sh, README.md, commands/opc/cap-nhat.md
+- [x] Tạo repo GitHub public (`github.com/tumichaelonline/opc`), thay `TODO-GITHUB-USERNAME` trong install.sh, README.md, commands/opc/cap-nhat.md — xong 16.07.2026, verify end-to-end PASS (xem AGENT-LOG.md).
 - [ ] Tạo trang https://kiemtiencham.com/apply/ (form KTC 1:1) vì bai-4.md đang trỏ về đó
-- [ ] Test cài thật trên 1 máy sạch (curl từ repo) và học thử đủ 4 bài
+- [ ] Tú Michael tự test 1 đơn mua thật, xác nhận email B0 + install.sh hoạt động đúng qua đường mua hàng thật (Claude Code không thực hiện giao dịch tiền thật)

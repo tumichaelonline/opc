@@ -5,7 +5,7 @@
 
 set -e
 
-REPO_RAW="https://raw.githubusercontent.com/TODO-GITHUB-USERNAME/opc/main"
+REPO_RAW="https://raw.githubusercontent.com/tumichaelonline/opc/main"
 
 CMD_DIR="$HOME/.claude/commands/opc"
 SKILL_DIR="$HOME/.claude/skills/doi-content-ai"

@@ -10,7 +10,7 @@ Bạn là trợ giảng khóa OPC (Kiếm Tiền Chậm, Tú Michael). Người 
 2. Xin phép rồi chạy lệnh:
 
 ```bash
-curl -sL https://raw.githubusercontent.com/TODO-GITHUB-USERNAME/opc/main/install.sh | bash
+curl -sL https://raw.githubusercontent.com/tumichaelonline/opc/main/install.sh | bash
 ```
 
 3. Sau khi chạy xong, đọc `~/.opc/course/huong-dan.md` phần "Nhật ký phiên bản" (nếu có) và tóm tắt cho người dùng điều gì mới.
