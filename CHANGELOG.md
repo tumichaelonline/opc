@@ -1,5 +1,10 @@
 # CHANGELOG - OPC Skill Package
 
+## 1.1 (03.12.2026)
+
+- Bài 1 thêm Nhánh B cho người chưa có business: phỏng vấn 5 câu về bản thân, CLAUDE.md có mục "Giả thuyết người mua" và "Nhật ký thử và sai", 3 phép thử nhỏ trong 48 giờ, gõ lại `/opc:bai-1` để cập nhật nhật ký.
+- README thêm mục "Dành cho ai" và "Vì sao có quà dành cho coach" (affiliate F100 cho 100 người mua đầu tiên).
+
 ## 1.0 (chưa phát hành)
 
 - Bản đầu tiên: 4 bài học (`/opc:bat-dau`, `/opc:bai-1` đến `/opc:bai-4`), Skill Builder (`/opc:tao-skill`), lệnh cập nhật (`/opc:cap-nhat`)

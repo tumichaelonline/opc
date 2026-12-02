@@ -1,15 +1,29 @@
 # 30 Phút Đổ Móng OPC
 
-Khóa học 4 bài, khoảng 30 phút, dành cho người Việt không biết code. Bạn không xem video. Bạn cài khóa học vào máy như một công cụ thật, rồi dùng nó ngay trên business của chính mình.
+Khóa học 4 bài, khoảng 30 phút, dành cho người Việt không biết code. Bạn không xem video. Bạn cài khóa học vào máy như một công cụ thật, rồi dùng nó ngay trên công việc của chính mình.
 
 Sản phẩm của [Kiếm Tiền Chậm](https://kiemtiencham.com), tác giả Tú Michael.
+
+## Dành cho ai
+
+Khóa này dành cho người muốn học bằng cách LÀM. Bạn không ngồi nghe lý thuyết. Cài xong là bắt tay làm luôn, trên công việc thật của bạn.
+
+- Bạn đang kinh doanh nhỏ, làm dịch vụ, dạy học hoặc tư vấn: Bài 1 dựng trợ lý hiểu business, khách hàng và giọng văn của bạn.
+- Bạn chưa có business: Bài 1 có đường riêng. Bạn ghi rõ mình là ai, đặt giả thuyết về người mình muốn giúp, rồi nhận 3 phép thử nhỏ để người thật trả lời giúp bạn. Hiểu mình và hiểu người mua cần gì chỉ có được qua thử và sai, không tra Google hay hỏi AI mà ra.
+- Bạn không biết code: không sao. Bạn chỉ cần dán 1 dòng lệnh, phần còn lại Claude hướng dẫn từng bước.
+
+## Vì sao có quà dành cho coach
+
+Tôi cần những người biết dạy để đưa cách làm này đến nhiều người hơn. Người dạy và người tư vấn là nhóm lan tỏa nhanh nhất, nên quà của Bài 1 là 30 prompt viết riêng cho coach.
+
+100 người đầu tiên mua OPC sẽ được mời vào chương trình affiliate F100 khi chương trình mở. Chi tiết hoa hồng tôi sẽ công bố lúc mở, không hứa trước con số nào.
 
 ## Bạn sẽ xây được gì
 
 | Bài | Lệnh | Thứ bạn tạo ra | Quà kèm theo |
 |-----|------|----------------|--------------|
 | 0 | `/opc:bat-dau` | Kiểm tra cài đặt, nhận bản đồ khóa học | |
-| 1 | `/opc:bai-1` | Trợ lý AI hiểu business của riêng bạn (file CLAUDE.md) | 30 Prompt AI cho Coach |
+| 1 | `/opc:bai-1` | Trợ lý AI hiểu bạn và business của bạn (file CLAUDE.md). Chưa có business thì nhận 3 phép thử nhỏ để tìm người mua | 30 Prompt AI cho Coach |
 | 2 | `/opc:bai-2` | Skill đầu tiên bạn tự xây, chạy bằng 1 dòng lệnh | Skill Builder (`/opc:tao-skill`) |
 | 3 | `/opc:bai-3` | 3 báo cáo nghiên cứu thị trường từ 3 AI agents chạy song song | 1 Quy Trình Agent mẫu |
 | 4 | `/opc:bai-4` | Một trang web thật, mở được trong browser | Template Lịch Nội Dung 30 Ngày |

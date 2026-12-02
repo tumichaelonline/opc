@@ -10,7 +10,7 @@ Khóa học của Kiếm Tiền Chậm, tác giả Tú Michael. Phiên bản 1.0
 | Thứ tự | Lệnh | Bạn tạo ra | Thời gian |
 |--------|------|-----------|-----------|
 | Bài 0 | `/opc:bat-dau` | Kiểm tra cài đặt + bản đồ khóa | 2 phút |
-| Bài 1 | `/opc:bai-1` | Trợ lý AI hiểu business của bạn (CLAUDE.md) | 5 phút |
+| Bài 1 | `/opc:bai-1` | Trợ lý AI hiểu bạn và business của bạn (CLAUDE.md), có nhánh cho người chưa có business | 5 phút |
 | Bài 2 | `/opc:bai-2` | Skill đầu tiên bạn tự xây | 8 phút |
 | Bài 3 | `/opc:bai-3` | 3 báo cáo nghiên cứu từ 3 agents song song | 12 phút |
 | Bài 4 | `/opc:bai-4` | Trang web thật mở trong browser | 8 phút |

@@ -36,13 +36,13 @@ Trình bày bảng này cho học viên:
 
 | Bài | Lệnh | Bạn tạo ra | Thời gian |
 |-----|------|-----------|-----------|
-| 1 | `/opc:bai-1` | Trợ lý AI hiểu business của riêng bạn | 5 phút |
+| 1 | `/opc:bai-1` | Trợ lý AI hiểu bạn và business của bạn (chưa có business cũng học được) | 5 phút |
 | 2 | `/opc:bai-2` | Skill đầu tiên bạn tự xây | 8 phút |
 | 3 | `/opc:bai-3` | 3 báo cáo nghiên cứu từ 3 agents chạy song song | 12 phút |
 | 4 | `/opc:bai-4` | Một trang web thật, mở trong browser | 8 phút |
 
 Nhấn mạnh 2 điều:
-- Mỗi bài tạo ra một thứ chạy được thật trên business của bạn, không có bài nào chỉ là lý thuyết.
+- Mỗi bài tạo ra một thứ chạy được thật trên công việc của bạn, không có bài nào chỉ là lý thuyết. Chưa có business thì Bài 1 có đường riêng.
 - Học đúng thứ tự. Bài sau dùng kết quả của bài trước.
 
 ### Bước 4: Chốt
