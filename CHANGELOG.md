@@ -1,5 +1,9 @@
 # CHANGELOG - OPC Skill Package
 
+## 1.1.2 (03.12.2026)
+
+- README: cấm học bằng AI bản chat (ví dụ nhà bếp), chọn 1 trong 4 app máy tính: Claude (khuyến nghị), Codex, Antigravity, Grok Build (Cursor cũ).
+
 ## 1.1.1 (03.12.2026)
 
 - README khuyến nghị Claude, thêm mục "Học bằng AI khác (bản thử)": 1 prompt cho ChatGPT, AGY, Codex đọc bài từ GitHub, nói rõ giới hạn (Bài 3 không chạy trên ChatGPT bản chat).

@@ -28,13 +28,23 @@ Tôi cần những người biết dạy để đưa cách làm này đến nhi�
 | 3 | `/opc:bai-3` | 3 báo cáo nghiên cứu thị trường từ 3 AI agents chạy song song | 1 Quy Trình Agent mẫu |
 | 4 | `/opc:bai-4` | Một trang web thật, mở được trong browser | Template Lịch Nội Dung 30 Ngày |
 
-## Cách cài (5 phút, không cần mở Terminal)
+## Không học bằng AI bản chat
+
+Bản chat (claude.ai, chatgpt.com, Gemini, grok.com trên web hay điện thoại) giống gọi món qua cửa sổ nhà hàng: đầu bếp đưa ra một đĩa, nhưng không vào được bếp nhà bạn, không mở được tủ lạnh (file của bạn), không ghi được sổ công thức (file ghi nhớ về bạn). App trên máy tính giống mời đầu bếp vào hẳn bếp nhà bạn. Khóa OPC dạy bạn làm chủ căn bếp đó, nên bắt buộc dùng app trên máy tính.
+
+Chọn 1 bếp:
+- **Claude (khuyến nghị):** app Claude, tab Code (tab Chat vẫn là cửa sổ gọi món). Khóa được viết và kiểm trên bếp này. Làm theo mục cài bên dưới.
+- **Đang dùng ChatGPT:** app Codex, https://openai.com/codex
+- **Đang dùng Gemini:** app Antigravity, https://antigravity.google/download
+- **Đang dùng Grok:** app Grok Build (trước đây là Cursor), https://grok.com/product/build
+
+Ba bếp sau là bản thử, xem mục "Học bằng AI khác".
+
+## Cách cài trên bếp Claude (5 phút, không cần mở Terminal)
 
 ### Bước 1: Có tài khoản Claude Pro
 
-Khuyến nghị dùng Claude: khóa được viết và kiểm trên Claude. Bạn cần gói Claude Pro (khoảng 20 USD, tức khoảng 500.000 đồng mỗi tháng) hoặc Max. Đăng ký tại https://claude.com/pricing. Không cần API key.
-
-Đang dùng ChatGPT, Antigravity (AGY) hay Codex? Xem mục "Học bằng AI khác" ở cuối phần cài.
+Bạn cần gói Claude Pro (khoảng 20 USD, tức khoảng 500.000 đồng mỗi tháng) hoặc Max. Đăng ký tại https://claude.com/pricing. Không cần API key.
 
 ### Bước 2: Cài app Claude cho máy tính
 
@@ -82,9 +92,9 @@ Dành cho ai quen dùng Terminal, hoặc khi cách trên bị kẹt.
 
 App Claude (tab Code) và Claude Code dùng chung thư mục, nên cài theo cách nào thì lệnh `/opc:` cũng hiện ở cả hai.
 
-### Học bằng AI khác (bản thử)
+### Học bằng AI khác: Codex, Antigravity, Grok Build (bản thử)
 
-Chưa có Claude thì bạn vẫn học được bằng AI đang dùng. Mở một cuộc trò chuyện mới, dán nguyên khối dưới đây:
+Cài app bạn chọn, tạo thư mục `OPC` trong Documents và mở thư mục đó trong app. Mở một cuộc trò chuyện mới với trợ lý (agent) của app, dán nguyên khối dưới đây:
 
 ```text
 Bạn là trợ giảng khóa học 30 Phút Đổ Móng OPC của Tú Michael. Tôi không rành kỹ thuật, hãy dẫn tôi từng bước bằng lời dễ hiểu.
@@ -106,10 +116,7 @@ Các file này viết cho Claude. Bạn đổi cho hợp với công cụ của 
 Bây giờ mở link Mở đầu và bắt đầu dạy tôi.
 ```
 
-Nói thật trước để bạn khỏi hụt hẫng:
-- AGY và Codex đọc được file và ghi được file trong máy, nên chạy được gần hết khóa.
-- ChatGPT bản chat trên web làm tốt Bài 1, làm được một phần Bài 2 và Bài 4. Bài 3 cần nhiều trợ lý chạy cùng lúc nên ChatGPT bản chat gần như không làm được.
-- Bản này chưa được kiểm kỹ như bản Claude. Kẹt ở đâu, bạn nhắn Tú Michael để sửa.
+Nói thật trước để bạn khỏi hụt hẫng: bản này chưa được kiểm kỹ như bếp Claude. Bước nào app của bạn chưa làm được, trợ lý sẽ nói thật và đưa cách làm tay gần nhất. Kẹt ở đâu, bạn nhắn Tú Michael để sửa.
 
 ## Cập nhật phiên bản mới
 
