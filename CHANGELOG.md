@@ -2,6 +2,7 @@
 
 ## 1.1 (03.12.2026)
 
+- Cài bằng 1 prompt trong app Claude (tab Code), không cần mở Terminal; cách Terminal giữ làm dự phòng.
 - Bài 1 thêm Nhánh B cho người chưa có business: phỏng vấn 5 câu về bản thân, CLAUDE.md có mục "Giả thuyết người mua" và "Nhật ký thử và sai", 3 phép thử nhỏ trong 48 giờ, gõ lại `/opc:bai-1` để cập nhật nhật ký.
 - README thêm mục "Dành cho ai" và "Vì sao có quà dành cho coach" (affiliate F100 cho 100 người mua đầu tiên).
 

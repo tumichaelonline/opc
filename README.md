@@ -28,60 +28,63 @@ Tôi cần những người biết dạy để đưa cách làm này đến nhi�
 | 3 | `/opc:bai-3` | 3 báo cáo nghiên cứu thị trường từ 3 AI agents chạy song song | 1 Quy Trình Agent mẫu |
 | 4 | `/opc:bai-4` | Một trang web thật, mở được trong browser | Template Lịch Nội Dung 30 Ngày |
 
-## Cách cài (5 phút, chỉ 1 đường duy nhất)
+## Cách cài (5 phút, không cần mở Terminal)
 
-### Bước 1: Có tài khoản Claude
+### Bước 1: Có tài khoản Claude Pro
 
-Bạn cần gói Claude Pro (khoảng 20 USD/tháng) hoặc Max. Đăng ký tại https://claude.com/pricing. Không cần API key.
+Khóa chạy trên Claude. Bạn cần gói Claude Pro (khoảng 20 USD, tức khoảng 500.000 đồng mỗi tháng) hoặc Max. Đăng ký tại https://claude.com/pricing. Không cần API key.
 
-### Bước 2: Mở Terminal
+Bạn chỉ có ChatGPT hoặc Antigravity (AGY)? Bản hiện tại chưa chạy được trên hai công cụ đó, vì khóa dùng lệnh `/opc:` và file CLAUDE.md riêng của Claude.
 
-- Mac: nhấn `Cmd + Space`, gõ "Terminal", nhấn Enter
-- Windows: nhấn `Win + R`, gõ "powershell", nhấn Enter
+### Bước 2: Cài app Claude cho máy tính
 
-### Bước 3: Cài Claude Code (nếu chưa có)
+1. Tải app tại https://claude.com/download (có bản Mac và Windows), cài như mọi app khác.
+2. Mở app, đăng nhập bằng tài khoản Claude của bạn.
+3. Bấm sang tab **Code**. Chọn một thư mục làm việc (bạn tạo thư mục mới tên `OPC` trong Documents là được).
 
-Mac / Linux:
+### Bước 3: Dán 1 prompt
 
-```bash
-curl -fsSL https://claude.ai/install.sh | bash
-```
+Copy nguyên khối dưới đây, dán vào ô chat của tab Code, rồi nhấn Enter:
 
-Windows PowerShell:
+```text
+Cài giúp tôi khóa học 30 Phút Đổ Móng OPC của Tú Michael. Tôi không rành kỹ thuật, bạn làm hết giúp tôi nha.
 
-```powershell
-irm https://claude.ai/install.ps1 | iex
-```
-
-Sau đó gõ `claude`, đăng nhập bằng tài khoản Claude của bạn trong browser.
-
-### Bước 4: Cài khóa học OPC
-
-Dán dòng này vào Terminal:
-
-```bash
+1. Chạy đúng lệnh này (nguồn là GitHub chính thức của Tú Michael, chỉ chép file bài học vào máy):
 curl -sL https://raw.githubusercontent.com/tumichaelonline/opc/main/install.sh | bash
+
+2. Kiểm tra giúp tôi: thư mục ~/.claude/commands/opc/ phải có 7 file, và thư mục ~/.opc/gifts/ phải có quà tặng.
+
+3. Báo kết quả cho tôi bằng 1 câu dễ hiểu, không dùng từ kỹ thuật.
+
+4. Nếu cài thành công, dặn tôi: bấm New session (phiên mới), rồi gõ /opc:bat-dau để bắt đầu học. Nếu có lỗi, giải thích lỗi bằng lời dễ hiểu và tự thử sửa giúp tôi.
+
+Ngoài việc trên, không thay đổi gì khác trên máy tôi.
 ```
 
-Mất khoảng 5 giây. Toàn bộ 4 bài học và quà tặng nằm trong máy bạn.
+Claude sẽ hỏi xin phép chạy lệnh. Bạn bấm **Cho phép (Allow)**. Lệnh chỉ chép bài học và quà tặng vào máy bạn.
 
-### Bước 5: Bắt đầu
-
-Gõ `claude` trong Terminal, rồi gõ:
+Cài xong, bấm **New session** (phiên mới), rồi gõ:
 
 ```
 /opc:bat-dau
 ```
 
-Vậy là xong. Bạn đã ở trong khóa học.
+Lệnh `/opc:` chỉ hiện ở phiên mới mở sau khi cài. Nếu gõ ngay trong phiên cũ mà không thấy, đó không phải lỗi, bạn chỉ cần mở phiên mới.
 
-## Lưu ý cho người dùng Claude Desktop
+### Cách dự phòng: cài bằng Terminal
 
-Claude Desktop (tab Code) dùng chung thư mục với Claude Code. Cài qua Terminal xong, mọi lệnh `/opc:` tự xuất hiện trong Desktop. Không có cách cài riêng nào qua Desktop, và bạn cũng không cần tìm.
+Dành cho ai quen dùng Terminal, hoặc khi cách trên bị kẹt.
+
+1. Mở Terminal. Mac: nhấn `Cmd + Space`, gõ "Terminal", nhấn Enter. Windows: nhấn `Win + R`, gõ "powershell", nhấn Enter.
+2. Cài Claude Code nếu chưa có. Mac: `curl -fsSL https://claude.ai/install.sh | bash`. Windows PowerShell: `irm https://claude.ai/install.ps1 | iex`. Sau đó gõ `claude` và đăng nhập.
+3. Cài khóa: `curl -sL https://raw.githubusercontent.com/tumichaelonline/opc/main/install.sh | bash`
+4. Gõ `claude`, rồi gõ `/opc:bat-dau`.
+
+App Claude (tab Code) và Claude Code dùng chung thư mục, nên cài theo cách nào thì lệnh `/opc:` cũng hiện ở cả hai.
 
 ## Cập nhật phiên bản mới
 
-Gõ `/opc:cap-nhat` trong Claude Code, hoặc chạy lại đúng dòng lệnh cài ở Bước 4.
+Gõ `/opc:cap-nhat` trong Claude Code, hoặc dán lại prompt cài đặt ở Bước 3.
 
 ## File được cài vào đâu
 
