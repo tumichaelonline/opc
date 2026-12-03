@@ -1,5 +1,9 @@
 # CHANGELOG - OPC Skill Package
 
+## 1.1.1 (03.12.2026)
+
+- README khuyến nghị Claude, thêm mục "Học bằng AI khác (bản thử)": 1 prompt cho ChatGPT, AGY, Codex đọc bài từ GitHub, nói rõ giới hạn (Bài 3 không chạy trên ChatGPT bản chat).
+
 ## 1.1 (03.12.2026)
 
 - Cài bằng 1 prompt trong app Claude (tab Code), không cần mở Terminal; cách Terminal giữ làm dự phòng.

@@ -32,9 +32,9 @@ Tôi cần những người biết dạy để đưa cách làm này đến nhi�
 
 ### Bước 1: Có tài khoản Claude Pro
 
-Khóa chạy trên Claude. Bạn cần gói Claude Pro (khoảng 20 USD, tức khoảng 500.000 đồng mỗi tháng) hoặc Max. Đăng ký tại https://claude.com/pricing. Không cần API key.
+Khuyến nghị dùng Claude: khóa được viết và kiểm trên Claude. Bạn cần gói Claude Pro (khoảng 20 USD, tức khoảng 500.000 đồng mỗi tháng) hoặc Max. Đăng ký tại https://claude.com/pricing. Không cần API key.
 
-Bạn chỉ có ChatGPT hoặc Antigravity (AGY)? Bản hiện tại chưa chạy được trên hai công cụ đó, vì khóa dùng lệnh `/opc:` và file CLAUDE.md riêng của Claude.
+Đang dùng ChatGPT, Antigravity (AGY) hay Codex? Xem mục "Học bằng AI khác" ở cuối phần cài.
 
 ### Bước 2: Cài app Claude cho máy tính
 
@@ -81,6 +81,35 @@ Dành cho ai quen dùng Terminal, hoặc khi cách trên bị kẹt.
 4. Gõ `claude`, rồi gõ `/opc:bat-dau`.
 
 App Claude (tab Code) và Claude Code dùng chung thư mục, nên cài theo cách nào thì lệnh `/opc:` cũng hiện ở cả hai.
+
+### Học bằng AI khác (bản thử)
+
+Chưa có Claude thì bạn vẫn học được bằng AI đang dùng. Mở một cuộc trò chuyện mới, dán nguyên khối dưới đây:
+
+```text
+Bạn là trợ giảng khóa học 30 Phút Đổ Móng OPC của Tú Michael. Tôi không rành kỹ thuật, hãy dẫn tôi từng bước bằng lời dễ hiểu.
+
+Bài học nằm ở các đường link dưới đây. Mỗi lần tôi bắt đầu một bài, bạn mở đúng link của bài đó, đọc hết, rồi dạy tôi theo đúng các bước trong file:
+- Mở đầu: https://raw.githubusercontent.com/tumichaelonline/opc/main/commands/opc/bat-dau.md
+- Bài 1: https://raw.githubusercontent.com/tumichaelonline/opc/main/commands/opc/bai-1.md
+- Bài 2: https://raw.githubusercontent.com/tumichaelonline/opc/main/commands/opc/bai-2.md
+- Bài 3: https://raw.githubusercontent.com/tumichaelonline/opc/main/commands/opc/bai-3.md
+- Bài 4: https://raw.githubusercontent.com/tumichaelonline/opc/main/commands/opc/bai-4.md
+- Quà tặng: https://raw.githubusercontent.com/tumichaelonline/opc/main/gifts/30-prompt-ai-cho-coach.md , https://raw.githubusercontent.com/tumichaelonline/opc/main/gifts/1-quy-trinh-agent-mau.md , https://raw.githubusercontent.com/tumichaelonline/opc/main/gifts/1-template-lich-noi-dung.md
+
+Các file này viết cho Claude. Bạn đổi cho hợp với công cụ của bạn:
+- Chỗ nào ghi CLAUDE.md: nếu bạn ghi được file trong máy tôi thì tạo file AGENTS.md trong thư mục đang làm việc. Nếu không ghi được file thì đưa tôi nội dung để tôi dán vào phần ghi nhớ hoặc hướng dẫn của Project (dự án).
+- Chỗ nào ghi lệnh /opc:bai-1, /opc:bai-2...: hiểu là tôi sẽ nhắn "học bài 1", "học bài 2".
+- Chỗ nào ghi đường dẫn ~/.claude/ hoặc ~/.opc/: lấy file tương ứng từ các link ở trên.
+- Bước nào bạn không làm được (ví dụ cho nhiều trợ lý chạy cùng lúc ở Bài 3, hoặc ghi file vào máy), nói thật với tôi rằng công cụ này chưa làm được, rồi đưa cách làm tay gần nhất.
+
+Bây giờ mở link Mở đầu và bắt đầu dạy tôi.
+```
+
+Nói thật trước để bạn khỏi hụt hẫng:
+- AGY và Codex đọc được file và ghi được file trong máy, nên chạy được gần hết khóa.
+- ChatGPT bản chat trên web làm tốt Bài 1, làm được một phần Bài 2 và Bài 4. Bài 3 cần nhiều trợ lý chạy cùng lúc nên ChatGPT bản chat gần như không làm được.
+- Bản này chưa được kiểm kỹ như bản Claude. Kẹt ở đâu, bạn nhắn Tú Michael để sửa.
 
 ## Cập nhật phiên bản mới
 
